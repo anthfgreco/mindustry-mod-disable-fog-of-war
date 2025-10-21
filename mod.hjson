@@ -1,0 +1,6 @@
+name: "disable-fog-of-war"
+displayName: "Disable Fog of War"
+author: "anthfgreco"
+description: "Disables fog of war for every map. Mainly for Erekir."
+version: "1.0.0"
+minGameVersion: "136"   
